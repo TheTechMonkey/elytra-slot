@@ -1,0 +1,25 @@
+{
+    "schemaVersion": 1,
+    "icon": "icon.png",
+    "id": "elytraslot",
+    "version": "${version}",
+    "name": "Elytra Slot!",
+    "description": "A dedicated elytra slot with vanilla-exact flight behavior. Unofficial 26.4 Fabric port of fmpapierz/Elytra-Slot 3.0.0 (TheTechMonkey tm1): uses its own inventory slot by default.",
+    "authors": ["warwa (fmpapierz)", "TechMonkey (26.4 port)"],
+    "contact": { "sources": "https://github.com/TheTechMonkey/elytra-slot" },
+    "license": "MIT",
+    "environment": "*",
+    "entrypoints": {
+        "main": ["com.warwa.elytraslot.fabric.ElytraSlotFabric"],
+        "client": ["com.warwa.elytraslot.fabric.ElytraSlotFabricClient"],
+        "modmenu": ["com.warwa.elytraslot.fabric.ElytraSlotModMenu"]
+    },
+    "mixins": ["elytraslot-common.mixins.json"],
+    "accessWidener": "elytraslot.accesswidener",
+    "depends": {
+        "fabricloader": ">=0.20.0",
+        "minecraft": "~26.4",
+        "java": ">=25",
+        "fabric-api": "*"
+    }
+}
