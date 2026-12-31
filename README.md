@@ -16,3 +16,7 @@ The elytra is stored in the vanilla BODY equipment slot, the same place Elytra S
 keeps it, so an elytra already worn there stays worn after switching.
 
 Install on the server and on every client. Needs Fabric API. Trinkets and Mod Menu are optional.
+
+## 3.0.0-tm2
+
+Fixed: in the creative inventory the elytra slot sat on top of the second hotbar slot. It is next to the armor slots again.

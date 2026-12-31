@@ -44,7 +44,10 @@ public abstract class CreativeInventoryScreenMixin
         super(menu, inventory, title);
     }
 
-    @Inject(method = "selectTab", at = @At("TAIL"))
+    // 26.4 builds the tab's slots in showTab (selectTab only presses the tab button), then makes a widget
+    // for each slot, so our slot has to be in the list before updateSlotWidgets.
+    @Inject(method = "showTab", at = @At(value = "INVOKE",
+        target = "Lnet/minecraft/client/gui/screens/inventory/CreativeModeInventoryScreen;updateSlotWidgets()V"))
     private void elytraslot$wrapElytraSlot(CreativeModeTab tab, CallbackInfo ci) {
         if (tab.getType() != CreativeModeTab.Type.INVENTORY) {
             return;
